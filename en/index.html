@@ -10,6 +10,44 @@
 <link rel="alternate" hreflang="ru" href="https://anti-procrastinator.com/ru/">
 <link rel="alternate" hreflang="x-default" href="https://anti-procrastinator.com/en/">
 <link rel="stylesheet" href="../css/styles.css">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0d1220">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anti-Procrastinator">
+<meta property="og:title" content="Procrastination Is Not Laziness | Anti-Procrastinator">
+<meta property="og:description" content="The science of procrastination: why the brain postpones, 4 procrastinator types, evidence-based techniques, and a demo of the CutTails app.">
+<meta property="og:url" content="https://anti-procrastinator.com/en/">
+<meta property="og:image" content="https://anti-procrastinator.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Procrastination Is Not Laziness | Anti-Procrastinator">
+<meta name="twitter:description" content="The science of procrastination: 4 procrastinator types, evidence-based methods, and a CutTails demo.">
+<meta name="twitter:image" content="https://anti-procrastinator.com/og-image.png">
+
+<!-- JSON-LD: website -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Anti-Procrastinator","url":"https://anti-procrastinator.com/en/","inLanguage":"en","description":"A popular-science project about procrastination and the CutTails app.","publisher":{"@type":"Organization","name":"CutTails","url":"https://app.cuttails.com","logo":"https://anti-procrastinator.com/og-image.png"}}
+</script>
+
+<!-- JSON-LD: FAQ -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[
+{"@type":"Question","name":"Is procrastination laziness?","acceptedAnswer":{"@type":"Answer","text":"No. Laziness is the absence of desire. Procrastination is desire present while actively fleeing an unpleasant emotion attached to the task. The lazy person doesn't suffer; the procrastinator suffers and postpones."}},
+{"@type":"Question","name":"Can procrastination be \"cured\" for good?","acceptedAnswer":{"@type":"Answer","text":"Procrastination isn't an illness but a behavioral pattern. You can't cure it, but you can retrain it: change the conditions under which the brain picks \"comfort now over gain later\". Practice lowers the frequency and strength of relapses."}},
+{"@type":"Question","name":"Where do I start if I'm completely stuck?","acceptedAnswer":{"@type":"Answer","text":"The two-minute rule: find the smallest possible action — open the file, type a heading, send one email. Start there. The moment of entry is the most expensive; everything after is cheaper."}},
+{"@type":"Question","name":"Does motivational literature help?","acceptedAnswer":{"@type":"Answer","text":"Often not: long lectures on \"how to stop postponing\" become another way of postponing — you read about the fight instead of fighting. Concrete mechanics work: timers, rewards, if-then plans."}},
+{"@type":"Question","name":"When is procrastination a sign of something more?","acceptedAnswer":{"@type":"Answer","text":"If postponing comes with persistent anxiety, low mood, apathy toward everything, and disrupted sleep — see a professional: it can be a symptom of depression or an anxiety disorder that requires professional help."}},
+{"@type":"Question","name":"What is CutTails and what does it have to do with this site?","acceptedAnswer":{"@type":"Answer","text":"CutTails is an anti-procrastination app with an AI companion: it helps you unpack a nagging task, break it down, and reach the first step. The site explains the nature of procrastination, and the app helps you put it into practice."}}
+]}
+</script>
 </head>
 <body>
 <header><div class="container nav">
@@ -24,7 +62,7 @@
   <h1>Procrastination is not laziness.<br>It's a brain <em>protecting you from discomfort</em> — in the most inconvenient way.</h1>
   <p class="lead">No lectures and no "just pull yourself together" here. There's science: why the brain gravitates to "later", which traps it sets for you, and what actually works — based on research, not social-media quotes.</p>
   <a class="btn btn-primary" href="#quiz">Take the quiz: what type are you?</a>
-  <a class="btn btn-ghost" href="#demo" onclick="openDemo()">Try the CutTails demo</a>
+  <a class="btn btn-ghost" href="https://app.cuttails.com" target="_blank" rel="noopener">Try the CutTails demo</a>
 </div>
 
 <div class="stats">
@@ -170,17 +208,8 @@
 
 </div>
 </main>
-<button id="demoBtn">Try the CutTails demo</button>
-<div id="demoModal">
-  <div class="demo-box">
-    <div class="demo-head"><strong>CutTails Demo</strong><button onclick="closeModal()" aria-label="Close">×</button></div>
-    <div class="demo-body">
-      <iframe id="demoFrame" style="width:100%;height:100%;border:none;display:none"></iframe>
-      <div class="demo-fallback" id="demoFallback"><p>App URL not set yet. Put your PWA URL into CONFIG.demoUrl in js/main.js — CutTails will open here.</p></div>
-    </div>
-  </div>
-</div>
-<footer><div class="container">Anti-Procrastinator — a popular-science project about procrastination. © 2026</div></footer>
+<a id="demoBtn" href="https://app.cuttails.com" target="_blank" rel="noopener">Try the CutTails demo</a>
+<footer><div class="container">Anti-Procrastinator — a popular-science project about procrastination. © 2026 · <a href="privacy.html">Privacy Policy</a></div></footer>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){

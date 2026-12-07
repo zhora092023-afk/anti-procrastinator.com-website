@@ -8,4 +8,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://anti-procrastinator.com/ru/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://anti-procrastinator.com/en/"/>
   </url>
+  <url><loc>https://anti-procrastinator.com/ru/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://anti-procrastinator.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anti-procrastinator.com/en/privacy.html"/>
+  </url>
+  <url><loc>https://anti-procrastinator.com/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://anti-procrastinator.com/ru/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://anti-procrastinator.com/en/privacy.html"/>
+  </url>
 </urlset>

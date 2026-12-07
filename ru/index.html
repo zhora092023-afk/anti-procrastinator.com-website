@@ -10,6 +10,44 @@
 <link rel="alternate" hreflang="ru" href="https://anti-procrastinator.com/ru/">
 <link rel="alternate" hreflang="x-default" href="https://anti-procrastinator.com/en/">
 <link rel="stylesheet" href="../css/styles.css">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#0d1220">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anti-Procrastinator">
+<meta property="og:title" content="Прокрастинация — это не лень | Anti-Procrastinator">
+<meta property="og:description" content="Наука о прокрастинации: почему мозг откладывает дела, 4 типа прокрастинаторов, техники с доказательной базой и демо приложения CutTails.">
+<meta property="og:url" content="https://anti-procrastinator.com/ru/">
+<meta property="og:image" content="https://anti-procrastinator.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Прокрастинация — это не лень | Anti-Procrastinator">
+<meta name="twitter:description" content="Наука о прокрастинации: 4 типа прокрастинаторов, методы с доказательной базой и демо CutTails.">
+<meta name="twitter:image" content="https://anti-procrastinator.com/og-image.png">
+
+<!-- JSON-LD: сайт -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Anti-Procrastinator","url":"https://anti-procrastinator.com/ru/","inLanguage":"ru","description":"Научно-популярный проект о прокрастинации и приложение CutTails.","publisher":{"@type":"Organization","name":"CutTails","url":"https://app.cuttails.com","logo":"https://anti-procrastinator.com/og-image.png"}}
+</script>
+
+<!-- JSON-LD: FAQ -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"ru","mainEntity":[
+{"@type":"Question","name":"Прокрастинация — это лень?","acceptedAnswer":{"@type":"Answer","text":"Нет. Лень — отсутствие желания. Прокрастинация — присутствие желания при активном бегстве от неприятной эмоции, связанной с задачей. Ленивый не страдает, прокрастинатор — страдает и откладывает."}},
+{"@type":"Question","name":"Можно ли «вылечить» прокрастинацию навсегда?","acceptedAnswer":{"@type":"Answer","text":"Прокрастинация — не болезнь, а поведенческий паттерн. Его нельзя «вылечить», но можно переучить: менять условия, при которых мозг выбирает «сейчас комфорт против потом выгоды». Практика снижает частоту и силу срывов."}},
+{"@type":"Question","name":"С чего начать, если я совсем «завис»?","acceptedAnswer":{"@type":"Answer","text":"Правило двух минут: найдите самое маленькое действие по задаче — открыть файл, написать заголовок, отправить одно письмо. Начните с него. Момент входа — самый дорогой, дальше дешевле."}},
+{"@type":"Question","name":"Помогает ли мотивационная литература?","acceptedAnswer":{"@type":"Answer","text":"Часто нет: длинные лекции «как перестать откладывать» сами становятся способом откладывания — вы читаете про борьбу вместо того, чтобы бороться. Работают конкретные механики: таймеры, награды, «если-то»-планы."}},
+{"@type":"Question","name":"Когда прокрастинация — признак чего-то большего?","acceptedAnswer":{"@type":"Answer","text":"Если откладывание сочетается с постоянной тревогой, подавленностью, апатией ко всему, нарушением сна — стоит обратиться к специалисту: это может быть симптомом депрессии или тревожного расстройства."}},
+{"@type":"Question","name":"Что такое CutTails и при чём тут сайт?","acceptedAnswer":{"@type":"Answer","text":"CutTails — приложение против прокрастинации с ИИ-компаньоном: помогает разобрать навязчивую задачу, разбить её и дойти до первого шага. Сайт объясняет природу прокрастинации, а приложение помогает применить это на практике."}}
+]}
+</script>
 </head>
 <body>
 <header><div class="container nav">
@@ -24,7 +62,7 @@
   <h1>Прокрастинация — это не лень.<br>Это мозг, который <em>защищает вас от дискомфорта</em> — очень неудобным способом.</h1>
   <p class="lead">Здесь нет нотаций и «просто возьми себя в руки». Есть наука: почему мозг тяготеет к последнему, какие ловушки прокрастинатора он подстраивает и что реально работает — по исследованиям, а не по цитатам из соцсетей.</p>
   <a class="btn btn-primary" href="#quiz">Пройти тест: какой вы прокрастинатор?</a>
-  <a class="btn btn-ghost" href="#demo" onclick="openDemo()">Попробовать демо CutTails</a>
+  <a class="btn btn-ghost" href="https://app.cuttails.com" target="_blank" rel="noopener">Попробовать демо CutTails</a>
 </div>
 
 <div class="stats">
@@ -170,17 +208,8 @@
 
 </div>
 </main>
-<button id="demoBtn">Попробовать демо CutTails</button>
-<div id="demoModal">
-  <div class="demo-box">
-    <div class="demo-head"><strong>CutTails Demo</strong><button onclick="closeModal()" aria-label="Close">×</button></div>
-    <div class="demo-body">
-      <iframe id="demoFrame" style="width:100%;height:100%;border:none;display:none"></iframe>
-      <div class="demo-fallback" id="demoFallback"><p>Пока не задан адрес приложения. В файле js/main.js вставьте URL вашей PWA в CONFIG.demoUrl — и здесь откроется CutTails.</p></div>
-    </div>
-  </div>
-</div>
-<footer><div class="container">Anti-Procrastinator — научно-популярный проект о прокрастинации. © 2026</div></footer>
+<a id="demoBtn" href="https://app.cuttails.com" target="_blank" rel="noopener">Попробовать демо CutTails</a>
+<footer><div class="container">Anti-Procrastinator — научно-популярный проект о прокрастинации. © 2026 · <a href="privacy.html">Политика конфиденциальности</a></div></footer>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){

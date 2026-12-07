@@ -21,7 +21,7 @@ header{position:sticky;top:0;background:rgba(13,18,32,.92);backdrop-filter:blur(
 .langs a{padding:6px 12px;border-radius:20px;border:1px solid #2a3560;font-size:14px;color:var(--muted)}
 .langs a.active{background:var(--accent);color:#fff;border-color:var(--accent)}
 .hero{padding:72px 0 48px}
-.hero h1{font-size:clamp(30px,4.5vw,46px);line-height:1.2;font-weight:800}
+.hero h1{font-size:clamp(30px,3.6vw,50px);line-height:1.2;font-weight:800;max-width:960px}
 .hero h1 em{color:var(--accent2);font-style:normal}
 .hero p.lead{margin:20px 0 28px;color:var(--muted);max-width:640px;font-size:17px}
 .btn{display:inline-block;padding:13px 26px;border-radius:28px;font-weight:600;cursor:pointer;border:none;font-size:16px}
@@ -55,20 +55,29 @@ article.card p:last-child{margin-bottom:0}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opts button{text-align:left;background:var(--card2);border:1px solid #2a3560;color:var(--text);padding:12px 16px;border-radius:10px;cursor:pointer;font-size:15px}
 .opts button:hover{border-color:var(--accent2)}
+.opts button.chosen{border-color:var(--accent2);background:rgba(61,220,151,.12)}
 #quizResult{background:var(--card2);border:1px solid var(--accent);border-radius:var(--radius);padding:26px;margin-top:20px;display:none}
 #quizResult h3{color:var(--accent2);margin-bottom:10px}
+#quizResult p{color:#c7cfe6;margin:10px 0}
+#quizResult .tech{margin-top:14px;background:var(--card);border-radius:10px;padding:12px 14px;font-size:14px}
+#quizResult .tech b{color:var(--accent2)}
+#quizResult .quiz-cta{margin-top:16px}
 /* FAQ */
 details{background:var(--card);border:1px solid #232c4d;border-radius:var(--radius);padding:18px 22px;margin-bottom:12px}
 details summary{cursor:pointer;font-weight:600}
 details p{margin-top:12px;color:#c7cfe6}
-/* Демо-виджет */
-#demoBtn{position:fixed;right:22px;bottom:22px;z-index:100;background:var(--accent2);color:#08131c;padding:12px 20px;border-radius:30px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.4);border:none;cursor:pointer;font-size:15px}
-#demoModal{position:fixed;inset:0;background:rgba(5,8,16,.8);display:none;z-index:200;align-items:center;justify-content:center;padding:20px}
-#demoModal.open{display:flex}
-.demo-box{background:var(--bg2);border:1px solid #2a3560;border-radius:16px;width:min(900px,100%);height:min(80vh,700px);display:flex;flex-direction:column;overflow:hidden}
-.demo-head{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid #232c4d}
-.demo-head button{background:none;border:none;color:var(--muted);font-size:22px;cursor:pointer}
-.demo-body{flex:1;overflow:auto}
-.demo-fallback{padding:40px;text-align:center;color:var(--muted)}
+/* Демо-кнопка (ссылка на веб-приложение CutTails) */
+#demoBtn{position:fixed;right:22px;bottom:22px;z-index:100;display:inline-block;background:var(--accent2);color:#08131c;padding:12px 20px;border-radius:30px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.4);font-size:15px}
+#demoBtn:hover{text-decoration:none;filter:brightness(1.08)}
 footer{border-top:1px solid #232c4d;padding:34px 0;color:var(--muted);font-size:14px}
 @media(max-width:720px){.nav nav{display:none}}
+
+/* Большие экраны (1920×1080 и шире) */
+@media (min-width:1440px){
+  .container{max-width:1280px}
+}
+@media (min-width:1800px){
+  .container{max-width:1400px}
+  .hero{padding:88px 0 56px}
+  section{padding:72px 0}
+}
