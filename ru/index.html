@@ -62,7 +62,7 @@
   <h1>Прокрастинация — это не лень.<br>Это мозг, который <em>защищает вас от дискомфорта</em> — очень неудобным способом.</h1>
   <p class="lead">Здесь нет нотаций и «просто возьми себя в руки». Есть наука: почему мозг тяготеет к последнему, какие ловушки прокрастинатора он подстраивает и что реально работает — по исследованиям, а не по цитатам из соцсетей.</p>
   <a class="btn btn-primary" href="#quiz">Пройти тест: какой вы прокрастинатор?</a>
-  <a class="btn btn-ghost" href="https://app.cuttails.com" target="_blank" rel="noopener">Попробовать демо CutTails</a>
+  <button type="button" class="btn btn-ghost js-open-access">Попробовать демо CutTails</button>
 </div>
 
 <div class="stats">
@@ -208,7 +208,32 @@
 
 </div>
 </main>
-<a id="demoBtn" href="https://app.cuttails.com" target="_blank" rel="noopener">Попробовать демо CutTails</a>
+<button type="button" id="demoBtn" class="js-open-access">Попробовать демо CutTails</button>
+<!-- Шлюз доступа: модалка с 3 путями -->
+<div id="accessModal" class="ap-modal" role="dialog" aria-modal="true" aria-labelledby="accessModalTitle">
+  <div class="ap-modal-content">
+    <button type="button" class="ap-close" aria-label="Закрыть">&times;</button>
+    <h2 class="ap-modal-title" id="accessModalTitle">CutTails ещё в раннем доступе</h2>
+    <p class="ap-modal-sub">Выберите, как хотите присоединиться — дальше всё устроим</p>
+    <div class="ap-access-cards">
+      <a class="ap-access-card" href="https://forms.yandex.ru/u/6aebbadec45c0741c2e41af7" target="_blank" rel="noopener" data-goal="access_notify">
+        <span class="ap-access-icon" aria-hidden="true">🔔</span>
+        <span class="ap-access-title">Сообщите о запуске</span>
+        <span class="ap-access-desc">Буду ждать открытого релиза</span>
+      </a>
+      <a class="ap-access-card ap-access-card--primary" href="https://forms.yandex.ru/u/6b181fd649af475b363c7e84" target="_blank" rel="noopener" data-goal="access_tester">
+        <span class="ap-access-icon" aria-hidden="true">🧪</span>
+        <span class="ap-access-title">Хочу в бета-тест</span>
+        <span class="ap-access-desc">Получить ранний доступ для тестирования</span>
+      </a>
+      <a class="ap-access-card" href="https://app.cuttails.com" target="_blank" rel="noopener" data-goal="access_login">
+        <span class="ap-access-icon" aria-hidden="true">🔑</span>
+        <span class="ap-access-title">Войти</span>
+        <span class="ap-access-desc">У меня уже есть доступ</span>
+      </a>
+    </div>
+  </div>
+</div>
 <footer><div class="container">Anti-Procrastinator — научно-популярный проект о прокрастинации. © 2026 · <a href="privacy.html">Политика конфиденциальности</a></div></footer>
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">

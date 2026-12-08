@@ -132,3 +132,55 @@ function showResult() {
 
 renderQuiz();
 
+// ── Шлюз доступа (модалка с 3 путями: уведомить / бета / вход) ───────────────
+(function () {
+  var modal = document.getElementById('accessModal');
+  if (!modal) return;
+
+  var METRIKA_ID = 114655816;
+  var lastFocused = null;
+
+  function openAccess() {
+    lastFocused = document.activeElement;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var closeBtn = modal.querySelector('.ap-close');
+    if (closeBtn) closeBtn.focus();
+    if (typeof ym !== 'undefined') ym(METRIKA_ID, 'reachGoal', 'access_open');
+  }
+
+  function closeAccess() {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    if (lastFocused) { lastFocused.focus(); lastFocused = null; }
+  }
+
+  document.querySelectorAll('.js-open-access').forEach(function (el) {
+    el.addEventListener('click', function (e) { e.preventDefault(); openAccess(); });
+  });
+
+  var closeBtn = modal.querySelector('.ap-close');
+  if (closeBtn) closeBtn.addEventListener('click', closeAccess);
+
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeAccess(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (!modal.classList.contains('open')) return;
+    if (e.key === 'Escape') { closeAccess(); return; }
+    if (e.key === 'Tab') {
+      var f = modal.querySelectorAll('button, a[href]');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  modal.querySelectorAll('.ap-access-card').forEach(function (card) {
+    card.addEventListener('click', function () {
+      var goal = card.getAttribute('data-goal');
+      if (goal && typeof ym !== 'undefined') ym(METRIKA_ID, 'reachGoal', goal);
+    });
+  });
+})();
+
